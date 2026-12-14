@@ -19,15 +19,16 @@ function calculateTotal(price, quantity) {
     const subtotal = calculateSubtotal(price, quantity);
     const percentage = getDiscountPercentage(quantity);
     const discount = Math.round(subtotal * percentage / 100);
-    // what are base and vat ?
+    // base, represents the amount the customer must pay after applying the discount but before adding taxes
     const base = subtotal - discount;
+    // VAT stands for Value Added Tax. In this exercise, the tax rate is 19%
     const vat = Math.round(base * 0.19);
 
     return base + vat;
 }
 
-const formatPesos = (value) => `$${value}`;
-// returns its result
+const formatPesos = (value) => `$${value}`; // returns its result
+
 
 // Step 2: Validate quantity
 

@@ -57,7 +57,7 @@ for (const key in product) {
 const alias = product;
 alias.stock = 5;
 
-// Prediction: 5, because both variables reference the same object.
+// Prediction: 5, 
 console.log(product.stock);
 
 const copy = { ...product };
